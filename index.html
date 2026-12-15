@@ -10,10 +10,10 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1, user-scalable=no" />
 
-    <title>Elijah E. Mullens | Exoplanet Atmospheres &amp; Planetary Science</title>
+    <title>Elijah E. Mullens - Exoplanet Atmospheres &amp; Planetary Science</title>
 
     <meta property="og:title"
-        content="Elijah E. Mullens | Exoplanet Researcher">
+        content="Elijah E. Mullens - Exoplanet Atmospheres &amp; Planetary Science">
 
 
     <meta name="description"
@@ -1907,10 +1907,26 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (scrollToDetails) {
             requestAnimationFrame(function () {
-                details.scrollIntoView({
-                    behavior: "smooth",
-                    block: "start"
+
+                const header = document.getElementById("header");
+                const mobileHeader = document.getElementById("titleBar");
+
+                const headerHeight = window.innerWidth <= 1024
+                    ? (mobileHeader ? mobileHeader.getBoundingClientRect().height : 60)
+                    : 0;
+
+                const offset = headerHeight + 25;
+
+                const targetPosition =
+                    details.getBoundingClientRect().top
+                    + window.scrollY
+                    - offset;
+
+                window.scrollTo({
+                    top: Math.max(0, targetPosition),
+                    behavior: "smooth"
                 });
+
             });
         }
     }

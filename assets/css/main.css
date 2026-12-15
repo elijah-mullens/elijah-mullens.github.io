@@ -3325,3 +3325,519 @@ input, select, textarea {
 			}
 
 	}
+
+/* =========================================
+   Research Focus Tabs
+   ========================================= */
+
+.research-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+.research-tab {
+    flex: 1;
+    min-width: 140px;
+    height: auto;
+    padding: 15px 12px;
+    background: #252525;
+    color: white !important;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    white-space: normal;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.research-tab:hover {
+    background: #333;
+    border-color: #5ccfb1;
+}
+
+.research-tab.active {
+    background: #5ccfb1;
+    color: #111 !important;
+    border-color: #5ccfb1;
+}
+
+.research-tab:focus-visible {
+    outline: 3px solid #f7be68;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   Research Panels
+   ========================================= */
+
+.research-panel {
+    animation: researchFade 0.3s ease;
+}
+
+.research-panel[hidden] {
+    display: none !important;
+}
+
+@keyframes researchFade {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+
+/* =========================================
+   Research Image Grid
+   ========================================= */
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.research-tile {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 5.61 / 1.46;
+    height: auto;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #444;
+    background: #222;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.research-tile img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.research-tile span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 12px 15px;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.95)
+    );
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.research-tile:hover {
+    border-color: #5ccfb1;
+    transform: translateY(-3px);
+}
+
+.research-tile:hover img {
+    transform: scale(1.06);
+}
+
+.research-tile:focus-visible {
+    outline: 3px solid #f7be68;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   Responsive Layout
+   ========================================= */
+
+@media screen and (max-width: 980px) {
+    .research-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .research-tabs {
+        flex-direction: column;
+    }
+
+    .research-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .research-panel {
+        animation: none;
+    }
+
+    .research-tile,
+    .research-tile img {
+        transition: none;
+    }
+}
+
+/* =========================================
+   Compact Homepage
+   ========================================= */
+
+@media screen and (min-width: 1025px) {
+
+    /* Reduce spacing around homepage sections */
+    .homepage #main > section .container {
+        padding-top: 1.5em;
+        padding-bottom: 1.5em;
+    }
+
+    /* Reduce introduction spacing */
+    .homepage #one h2 {
+        margin-bottom: 0.4em;
+    }
+
+    .homepage #one p {
+        margin-bottom: 0.7em;
+        line-height: 1.5;
+    }
+
+    /* Reduce research section spacing */
+    .homepage #two h3 {
+        margin-bottom: 0.5em;
+    }
+
+    .homepage .research-tabs {
+        margin: 15px 0;
+        gap: 8px;
+    }
+
+    .homepage .research-tab {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    /* Compact research tiles */
+    .homepage .research-grid {
+        gap: 12px;
+    }
+
+    .homepage .research-tile {
+        aspect-ratio: 5.61 / 1.46;
+    }
+
+    .homepage .research-tile span {
+        font-size: 15px;
+        padding: 20px 8px 10px;
+    }
+
+}
+
+@media screen and (min-width: 1025px) {
+
+    .homepage #one .image.main {
+        height: 140px;
+        overflow: hidden;
+    }
+
+    .homepage #one .image.main img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+}
+
+/* Center research tiles while maintaining consistent sizes */
+
+.research-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.research-tile {
+    flex: 0 0 calc((100% - 24px) / 3);
+    aspect-ratio: 5.61 / 1.46;
+    height: auto;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    .research-tile {
+        flex: 0 0 100%;
+    }
+}
+
+/* Black footer to match homepage */
+
+.homepage #footer {
+    background: #131313;
+    border-top: none;
+    color: #888;
+}
+
+.homepage #footer .copyright {
+    color: #888;
+}
+
+.homepage #footer .container {
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+/* Maintain consistent Research section height */
+
+.homepage #two {
+    min-height: 400px;
+}
+
+/* =========================================
+   Homepage Profile Links
+   ========================================= */
+
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    margin: 15px 0 20px;
+}
+
+.profile-links a {
+    color: #5ccfb1;
+    font-size: 16px;
+    text-decoration: none;
+    border-bottom: none;
+    white-space: nowrap;
+}
+
+.profile-links a:hover {
+    color: gold;
+}
+
+.profile-links .icon {
+    margin-right: 5px;
+}
+
+@media screen and (max-width: 600px) {
+    .profile-links {
+        gap: 10px 16px;
+    }
+
+    .profile-links a {
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   Expanded Research Descriptions
+   ========================================= */
+
+#research-details {
+    margin-top: 35px;
+    padding: 25px;
+    background: #202020;
+    border: 1px solid #444;
+    border-radius: 10px;
+    scroll-margin-top: 30px;
+}
+
+#research-details[hidden] {
+    display: none !important;
+}
+
+.research-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.research-details-header h3 {
+    color: #5ccfb1;
+    margin: 0;
+}
+
+#close-research-details {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+#close-research-details:hover {
+    color: #5ccfb1;
+}
+
+#research-details .features article {
+    margin-top: 0;
+}
+
+#research-details .features article .inner {
+    color: white;
+}
+
+/* Mobile */
+@media screen and (max-width: 736px) {
+
+    #research-details {
+        padding: 15px;
+    }
+
+    #research-details .features article {
+        display: block;
+    }
+
+    #research-details .features article > .image {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    #research-details .features article .inner {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   Homepage Profile Links
+   ========================================= */
+
+/* Bring links closer to the name */
+.homepage #one header.major h2 {
+    margin-bottom: 0.2em;
+}
+
+/* Space links evenly and separate them from the bio */
+.homepage .profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 28px;
+    margin: 0 0 25px 0;
+}
+
+/* Link appearance */
+.homepage .profile-links a {
+    color: #5ccfb1 !important;
+    font-size: 17px;
+    text-decoration: none;
+    border-bottom: none;
+    white-space: nowrap;
+}
+
+/* Icon spacing */
+.homepage .profile-links .icon {
+    margin-right: 6px;
+}
+
+/* Hover effect */
+.homepage .profile-links a:hover {
+    color: gold !important;
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+
+    .homepage .profile-links {
+        gap: 10px 18px;
+        margin-bottom: 20px;
+    }
+
+    .homepage .profile-links a {
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   Resources and About Expandable Sections
+   ========================================= */
+
+.resource-section {
+    background: #202020;
+    border: 1px solid #444;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+/* Clickable section headings */
+
+.resource-section summary {
+    padding: 18px 22px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.resource-section summary:hover {
+    color: #5ccfb1;
+}
+
+/* Expanded content */
+
+.resource-content {
+    padding: 5px 22px 22px;
+    color: white;
+}
+
+.resource-content a {
+    color: #5ccfb1;
+    text-decoration: none;
+    border-bottom: none;
+}
+
+.resource-content a:hover {
+    color: gold;
+}
+
+.resource-content h4 {
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+
+/* Preserve original image-left, text-right layout */
+
+.resource-content .features article {
+    margin-top: 0;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 736px) {
+
+    .resource-section summary {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .resource-content {
+        padding: 5px 15px 18px;
+    }
+
+    .resource-content .features article {
+        display: block;
+    }
+
+    .resource-content .features article > .image {
+        display: block;
+        width: 100%;
+        float: none;
+        margin-bottom: 20px;
+    }
+
+    .resource-content .features article .inner {
+        width: 100%;
+    }
+}

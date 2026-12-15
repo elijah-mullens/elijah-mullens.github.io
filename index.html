@@ -1,591 +1,1861 @@
 <!DOCTYPE HTML>
 <!--
-	Read Only by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+    Read Only by HTML5 UP
+    html5up.net | @ajlkn
+    Free for personal and commercial use under the CCA 3.0 license
 -->
 <html>
-	<head>
-		<title>Elijah Mullens</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<meta name="google-site-verification" content="mAr_xykPksGGw3W4fk9aFD0hxjNw2FJf50kIbzHR_AE" />
-	</head>
-	<body class="is-preload">
+<head>
+    <title>Elijah Mullens</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
 
-		<!-- Header -->
-			<section id="header">
-				<header>
-					<span class="image avatar"><img src="images/Slack_Profile.jpg" alt="" /></span>
-					<h1 id="logo" style="font-size: 25px;"><a href="#">Elijah Mullens</a></h1>
-					<p style="font-size: 14px;">Cornell University
-                    </p>
-					<p style="font-size: 14px;">PhD Student<br />
-                    </p>
-				</header>
-				<nav id="nav">
-					<ul>
-						<li><a href="#one" class="active">About</a></li>
-                        <li><a href="#two">Highlights</a></li>
-						<li><a href="#three">Aerosol Database</a></li>
-						<li><a href="#four">Open-Source Code</a></li>
-						<li><a href="#five">Press</a></li>
-						<li><a href="#six">CV</a></li>
-					</ul>
-				</nav>
-				<footer>
-					<ul class="icons">
-						<li><a href="https://github.com/elijah-mullens" class="icon brands fa-github"><span class="label">Github</span></a></li>
-						<li><a href="mailto:eem85@cornell.edu" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-					</ul>
-				</footer>
-			</section>
+    <meta name="google-site-verification"
+          content="mAr_xykPksGGw3W4fk9aFD0hxjNw2FJf50kIbzHR_AE" />
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+    <!-- Additional Homepage Styling -->
+    <style>
 
-				<!-- Main -->
-					<div id="main">
+        /* Profile Links */
 
-						<!-- One -->
-							<section id="one">
-								<div class="image main" data-position="center">
-									<img src="images/WASP-17b-banner.jpeg" alt="" />
-								</div>
-								<div class="container">
-									<header class="major">
-										<h2 style="color: gold">Elijah Mullens</h2>
-									</header>
-									<p style="color: white">I am a fourth-year PhD student at Cornell University's Department of Astronomy interested in the characterization of exoplanets 
-										via atmospheric retrievals, laboratory work, and forward models.
-									</p>
+        .homepage #one header.major h2 {
+            margin-bottom: 0.2em;
+        }
 
-									<p style="color: white">My main interest is exploring silicate clouds in hot exoplanet atmospheres by taking laboratory 
-										measurements of optical properties of silicates, building forward chemical and global 
-										climate models, and fitting JWST data with atmospheric retrievals. My favorite planets are WD 1856b, WASP-17b, and Neptune.
-										</p>
-									<p style="color: white">
-										I grew up in the panhandle of Florida on the 'Forgotten Coast' and received a B.S. in Mathematics, Physics, and 
-										Astrophysics (with a minor in Japanese) from the University of Florida in 2021, completing a portion of my degree in an exchange program at Nagoya University (名古屋大学). During 
-										my gap year, between undergraduate and graduate school, I worked as a planetarium instructor 
-										where I gave talks and demonstrations to young students and the general public on topics 
-										ranging from local astronomy to the basics of general relativity. I recieved my M.S. from Cornell University in 2024. 
-									</p>
-									<p style="color: white">
-										All of the code I develop for my research is open-source and linked below, with multiple user-friendly tutorials. 
-										Please feel free to reach out if you have any questions about my projects or open-source codes below, or if you want to collaborate!
-									</p>
-								</div>
-							</section>
+        .homepage .profile-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 28px;
+            margin: 0 0 25px 0;
+        }
+
+        .homepage .profile-links a {
+            color: #5ccfb1 !important;
+            font-size: 17px;
+            text-decoration: none;
+            border-bottom: none;
+            white-space: nowrap;
+        }
+
+        .homepage .profile-links a:hover {
+            color: gold !important;
+        }
+
+        .homepage .profile-links .icon {
+            margin-right: 6px;
+        }
 
 
-						<!-- Three -->
-                            <section id="two">
-								<div class="container">
-									<h3 style="color: white">Research Highlights</h3>
-									<div class="features">
-										<article>
-											<img src="images/Transmission-Clear-Gray-Silicates-PostRef_page-0001.jpg" alt="" class = 'image'>
-											<div class="inner">
-												<h4 style="color: white">Atmospheric Retrievals with Mie Scattering Aerosols</h4>
-												<p style="font-size: 19px; color: white">I was the lead developer of <a  style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href = "https://github.com/MartianColonist/POSEIDON/releases/tag/v1.2.0">POSEIDON v1.2</a>, which included Mie-scattering aerosols in transmission, thermal emission, and reflection geometries. POSEIDON is an open-source atmospheric retrieval code developed by Dr. Ryan MacDonald.</p>
-												<a style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://ui.adsabs.harvard.edu/abs/2024ApJ...977..105M/abstract">Implementation of Aerosol Mie Scattering in POSEIDON with Application to the Hot Jupiter HD 189733 b's Transmission, Emission, and Reflected Light Spectrum (Mullens et al. 2024)</a><br><br>
-												<a style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://github.com/MartianColonist/POSEIDON">POSEIDON GitHub</a><br><br>
-												<img src="images/Graphical Abstract.jpg" alt="" class="center">
-											</div>
-										</article>
-										<article>
-											<img src="images/GrainDirectionalityPic.jpg" alt="" class = 'image'>
-											<div class="inner">
-												<h4 style="color: white">Crystalline Grain Directionality</h4>
-												<p style="font-size: 19px; color: white">I explored the observable effects of crystalline grain directionality in hot Jupiter atmospheres, utilizing the orientation-specific attenuation to probe for aerosol-wind interactions.</p>
-												<p style="font-size: 19px; color: white">The same physical processes that produce beautiful optical phenomena such as sun dogs, crown flashes, 'fire rainbows', and moon halos can be detected in mid-infrared wavelengths to probe aerosol-atmospheric interactions. Alongside the paper below <a  style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href = "https://github.com/MartianColonist/POSEIDON/releases/tag/v1.3.1">POSEIDON v1.3.1</a> was released, which I was the lead developer on.</p>
-												<a target="_blank" rel="noopener noreferrer" style="font-size: 19px; color: #5ccfb1" href="https://ui.adsabs.harvard.edu/abs/2025ApJ...988L..43M/abstract">Silicate Sundogs: Probing the Effects of Grain Directionality in Exoplanet Observations (Mullens & Lewis 2025)</a><br><br>
-											</div><br><br>
-											<img src="images/AlignedCrystalExamples_lower_res.jpg" alt="" class="image">
-										</article>
-										<article>
-											<img src="images/Retrieval-Figure.jpg" alt="" class = 'image'>
-											<div class="inner">
-												<h4 style="color: white">WASP-17b JWST Observations</h4>
-												<p style="font-size: 19px; color: white">I am the retrieval lead for the WASP-17b transmission analyses part of the Deep Reconnaissance of Exoplanet Atmospheres through Multi-instrument Spectroscopy (DREAMS) program
-												where POSEIDON was utilized to detect SiO2 crystals in the atmosphere of WASP-17b.</p>
-												<a target="_blank" rel="noopener noreferrer" style="font-size: 19px; color: #5ccfb1" href="https://ui.adsabs.harvard.edu/abs/2023ApJ...956L..32G/abstract">JWST-TST DREAMS: Quartz Clouds in the Atmosphere of WASP-17b (Grant et al. 2023)</a><br><br>
-												<a target="_blank" rel="noopener noreferrer" style="font-size: 19px; color: #5ccfb1" href="https://ui.adsabs.harvard.edu/abs/2025AJ....169...86L/abstract">JWST-TST DREAMS: A Precise Water Abundance for Hot Jupiter WASP-17b from the NIRISS SOSS Transmission Spectrum (Louie et al. 2025)</a><br><br>
-												<p style="font-size: 19px; color: white">I am the PI for JWST Cycle 4 GO 8309: It’s (poly)Morphin’ Time! Solving the quartz quandary of WASP-17b, with observations slated to take place in 2026.</p>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://www.stsci.edu/jwst/science-execution/program-information?id=8309">&#x2937; Program Information</a><br><br>
-												<img src="images/polymorphin.jpg" alt="" class="center">
-											</div>
-										</article>
-										<article>
-											<img src="images/BDBroiler.jpg" alt="" class = 'image'>
-											<div class="inner">
-												<h4 style="color: white">Eccentric Objects</h4>
-												<p style="font-size: 19px; color: white">Eccentric objects provide a nature-given laboratory to explore how atmospheric chemistry, cloud formation/sublimation, and dynamics react to changing incident stellar radiation. These objects also experience tidal heating that allow us to probe the interior structure of these objects.</p>
-												<p style="font-size: 19px; color: white">My current research focuses on exploring eccentric transiting brown dwarfs and sub-Neptunes.</p>
-												<p style="font-size: 19px; color: white">I am the PI for JWST Cycle 4 GO 7686: Brown Dwarf Broiler: Probing Chemical Quenching and Heat Redistribution in a Highly-Eccentric Brown Dwarf, with observations slated to take place in 2026.</p>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://www.stsci.edu/jwst/science-execution/program-information?id=7686">&#x2937; Program Information</a><br>
-											</div>
-										</article>
-                                        <article>
-											<img src="images/Full-Model-Assumption-Plot-Europa.jpg" alt="" class = 'image'>
-											<div class="inner">
-												<h4 style="color: white">Post Main Sequence</h4>
-												<p style="font-size: 19px; color: white">Most stars with exoplanets will evolve through the red giant branch and end up as a white dwarf. I am interested in exploring the surface and atmospheric evolution of objects during and after the post main sequence by forward modeling of Solar System objects and fitting JWST spectra of exoplanets around white dwarfs.</p>
-												<p style="font-size: 19px; color: white">I developed a code to model the 2D surface evolution of the icy moon Europa during the red giant branch to study if it can retain its surface water during and after the post main sequence.</p>
-												<a style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://ui.adsabs.harvard.edu/abs/2025MNRAS.tmp..781M/abstract">Life after death: Europa in the evolving Habitable Zone of a Red Sun (Mullens et al. 2024)</a><br><br>
-											</div>
-										</article>
-                                        <article>
-											<img src="images/Website-Pictures-2.jpg" alt="" class = 'image'>
-											<div class="inner">
-												<h4 style="color: white">ISM Simulation Analysis</h4>
-												<p style="font-size: 19px; color: white">I developed a pipeline that automatically fits 3-dimension radial density profiles of molecular clouds in ISM observations and simulations.</p>
-												<a style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://ui.adsabs.harvard.edu/abs/2024ApJ...966..127M/abstract">Characterizing the 3D Structure of Molecular Cloud Envelopes in the Cloud Factory Simulations (Mullens et al. 2024)</a><br><br>
-											</div>
-										</article>
-                                        <article>
-											<img src="images/IMG_7104.jpg" alt="" class = 'image'>
-											<div class="inner">
-												<h4 style="color: white">Outreach</h4>
-												<p style="font-size: 19px; color: white">During my gap year I worked as a planetarium instructor, and as a graduate student I have volunteered to make and give presentations with demos about exoplanets to public schools. I am currently working on a project that promotes outreach in rural areas in the northeastern and southern United States.</p>
-											</div>
-										</article>
-									</div>
-								</div>
-							</section>
+        /* Expanded Research Description */
 
-							<section id="three">
-								<div class="container">
-									<h3 style="color: white">Aerosol Database</h3>
-									<div class="features">
-										<article>
-											<img src="images/Transmission-Cloud-Exploration-new.jpg" alt="" class = 'image'>
-											<div class="inner">
-												<p style="font-size: 19px; color: white">I developed an open-source aerosol database with refractive indices, precomputed aerosol cross sections, and precomputed scattering properties. Additionally, I developed code that precomputes aerosol properties using multiprocessing (see Tutorials below).</p>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://zenodo.org/records/15711943">&#x2937; Precomputed Aerosol Database Download (Zenodo containing precomputed databases and refractive index txt files) </a><br><br>
-												<p style="font-size: 19px; color: white">Aerosol Database Links (released concurrently with POSEIDON v1.2, includes aerosols relevant for all atmospheric temperatures)</p>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/opacity_database.html#aerosol-database">&#x2937; Aerosol Database Online Documentation (POSEIDON ReadTheDocs Table)</a><br>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="./documents/aerosol_database.pdf">&#x2937; Aerosol Database PDF Documentation (Refractive Index Citations and Cross Section Previews)</a><br>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://github.com/MartianColonist/POSEIDON/tree/main/POSEIDON/reference_data/refractive_indices_txt_files">&#x2937; Refractive Index Files (txt files, GitHub) </a><br>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/_static/Aerosol-Database-Readme.txt">&#x2937; Refractive Index File Descriptions (Detailed description of how lab data was taken of refractive indices) </a><br><br>
-												<p style="font-size: 19px; color: white"> POSEIDON v1.3.1's release included 144 new temperature and directional dependent aerosols relevant for hot Jupiter and brown dwarf atmospheres.</p>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/opacity_database.html#optional-aerosol-directionality-temperature-dependence-database">&#x2937; Directional and Temperature Dependent Aerosol Online Documententation (POSEIDON ReadTheDocs Table)</a><br>
-												<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="./documents/Aerosol-Directional-Temperature-Dependent-References.pdf">&#x2937; Directional and Temperature Dependent Aerosol PDF Documententation (Refractive Index Citations and Cross Section Previews)</a><br>
-											</div>
-										</article>
-									</div>
-								</div>
-							</section>
+        #research-details {
+            margin-top: 28px;
+            padding: 22px;
+            background: #202020;
+            border: 1px solid #444;
+            border-radius: 10px;
+            scroll-margin-top: 24px;
+        }
 
-							<section id="four">
-								<div class="container">
-									<h4 style="color: white">Open-Source Code</h3>
-									<p style="font-size: 16px; color: white">Tutorial Notebooks I developed for POSEIDON v1.2:</p>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/transmission_clouds.html#">&#x2937; Clouds in Transmission Spectra</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/emission_scattering.html">&#x2937; Thermal Scattering</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/reflection.html">&#x2937; Reflection in Hot Jupiters</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/brown_dwarf.html#A-Y-Dwarf-with-Scattering-Clouds">&#x2937; A Y-Dwarf with Scattering Clouds</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/PT_profiles.html#">&#x2937; Pressure-Temperature Profiles</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/transmission_contributions.html">&#x2937; Transmission Spectra Model Visuals</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/emission_contributions.html">&#x2937; Emission Spectra Model Visuals</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/advanced_visuals.html#">&#x2937; Analysing and Visualising Retrieval Results</a><br><br>
+        #research-details[hidden],
+        .project-content[hidden] {
+            display: none !important;
+        }
 
-									<p style="font-size: 16px; color: white">Tutorial Notebooks I developed for POSEIDON v1.3.1:</p>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/aerosol_advanced_directionality.html">&#x2937; Aerosols Advanced: Crystalline Aerosol Directionality and Temperature Dependence</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/reflection_emission_advanced_aerosols.html">&#x2937; Aerosols Advanced: Overlapping Aerosol Species + 2 Aerosol Species Patchy Clouds</a><br><br>
+        .research-details-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .research-details-header h3 {
+            color: #5ccfb1;
+            margin: 0;
+        }
+
+        #close-research-details {
+            background: transparent;
+            box-shadow: none;
+            color: white;
+            font-size: 28px;
+            padding: 0 10px;
+            cursor: pointer;
+        }
+
+        #close-research-details:hover {
+            color: #5ccfb1;
+        }
+
+        #research-details .features article {
+            margin-top: 0;
+        }
+
+        #research-details .features article .inner {
+            color: white;
+        }
+
+        #research-details a {
+            color: #5ccfb1;
+        }
 
 
-									<p style="font-size: 16px; color: white">Tutorial Notebook I developed for the Aerosol Database:</p>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/aerosol_database.html">&#x2937; Making an Aerosol Database</a><br><br>
+        /* Mobile Layout */
 
-									<p style="font-size: 16px; color: white">GitHub for ISM Pipeline (w/ Tutorial Notebooks):</p>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://github.com/elijah-mullens/Skeletonizing-and-Analyzing-Pipeline-for-3D-Interstellar-Cloud-Ensembles">&#x2937; ISM Pipeline GitHub</a><br><br>
+        @media screen and (max-width: 736px) {
 
-									<p style="font-size: 16px; color: white">Zenodo Repositories for Papers:</p>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://zenodo.org/records/13755771">&#x2937; POSEIDON v1.2 Paper Zenodo</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://zenodo.org/records/15712070">&#x2937; Silicate Sundog Paper Zenodo</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://zenodo.org/records/15375314">&#x2937; Europa in a Red Sun Paper Zenodo (includes Simulation Code)</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://zenodo.org/records/10157333">&#x2937; ISM Paper Zenodo</a><br>
-								</div>
-							</section>
+            .homepage .profile-links {
+                gap: 10px 18px;
+            }
 
-							<section id="five">
-								<div class="container">
-									<h4 style="color: white">Press</h3>
-									<a style="font-size: 16px; color: #5ccfb1 " target="_blank" rel="noopener noreferrer" href="https://www.nasa.gov/missions/webb/webb-detects-tiny-quartz-crystals-in-the-clouds-of-a-hot-gas-giant/">&#x2937; NASA Press Release for WASP-17b Quartz Clouds</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://research.astro.cornell.edu/news/cornell-astronomers-win-time-james-webb-space-telescope">&#x2937; Cornell Chronicle Article about JWST Cycle 4 Accepted Proposals</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://www.space.com/astronomy/when-the-sun-dies-could-life-survive-on-the-jupiter-ocean-moon-europa">&#x2937; Space Article about Europa in a Red Sun</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://www.universetoday.com/articles/will-europa-become-a-habitable-world-when-the-sun-becomes-a-red-giant">&#x2937; Universe Today Article about Europa in a Red Sun</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://news.cornell.edu/stories/2025/07/sun-dogs-other-celestial-effects-could-appear-alien-skies">&#x2937; Cornell Chronicle Article about Silicate Sundogs</a><br>
-									<a style="font-size: 16px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://www.13abc.com/2025/08/28/moment-science-sun-dogs-are-possible-other-planets-new-study-suggests/">&#x2937; ABC News Interview about Silicate Sundogs</a><br>
-								</div>
-							</section>
+            .homepage .profile-links a {
+                font-size: 15px;
+            }
 
-                        	<!-- Four -->
-							<section id="six">
-								<div class="container">
-									<h4 style="color: white">CV</h3>
-									<p style="font-size: 19px; color: white">You can find my long CV <a style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="./documents/EEMullens_CV_062026.pdf">here (Updated 6/2026).</a></p><br>
-									<a style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://ui.adsabs.harvard.edu/user/libraries/q1Xy6NrSQQOX5rgkMws0yw"> NASA ADS First Author / Lead Modeler Papers</a><br>
-									<a style="font-size: 19px; color: #5ccfb1" target="_blank" rel="noopener noreferrer" href="https://ui.adsabs.harvard.edu/user/libraries/bv2nyzp_TUO_57cWxCdk7A"> NASA ADS Co-Author Papers</a><br>
-								</div>
-							</section>
+            #research-details {
+                padding: 14px;
+            }
 
-						<!-- Five --
-						<!--
-							<section id="five">
-								<div class="container">
-									<h3>Elements</h3>
+            #research-details .features article {
+                display: block;
+            }
 
-									<section>
-										<h4>Text</h4>
-										<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-										This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-										This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-										<hr />
-										<header>
-											<h4>Heading with a Subtitle</h4>
-											<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-										</header>
-										<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-										<header>
-											<h5>Heading with a Subtitle</h5>
-											<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-										</header>
-										<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-										<hr />
-										<h2>Heading Level 2</h2>
-										<h3>Heading Level 3</h3>
-										<h4>Heading Level 4</h4>
-										<h5>Heading Level 5</h5>
-										<h6>Heading Level 6</h6>
-										<hr />
-										<h5>Blockquote</h5>
-										<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-										<h5>Preformatted</h5>
-										<pre><code>i = 0;
+            #research-details .features article > .image {
+                display: block;
+                width: 100%;
+                float: none;
+                margin: 0 0 20px;
+            }
 
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
+            #research-details .features article .inner {
+                width: 100%;
+            }
+        }
+/* =========================================
+   Research Descriptions: Single Column
+   ========================================= */
+
+/* Override the original HTML5 UP two-column layout */
+#research-details .features article {
+    display: block;
 }
 
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-									</section>
+/* Center research figures above the text */
+#research-details .features article > img.image {
+    display: block;
+    float: none;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 0 auto 25px;
+}
 
-									<section>
-										<h4>Lists</h4>
-										<div class="row">
-											<div class="col-6 col-12-xsmall">
-												<h5>Unordered</h5>
-												<ul>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Sagittis adipiscing lorem eleifend.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ul>
-												<h5>Alternate</h5>
-												<ul class="alt">
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Sagittis adipiscing lorem eleifend.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ul>
-											</div>
-											<div class="col-6 col-12-xsmall">
-												<h5>Ordered</h5>
-												<ol>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Etiam vel felis at lorem sed viverra.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Etiam vel felis at lorem sed viverra.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ol>
-												<h5>Icons</h5>
-												<ul class="icons">
-													<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-													<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-													<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-													<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-													<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-													<li><a href="#" class="icon brands fa-tumblr"><span class="label">Tumblr</span></a></li>
-												</ul>
-											</div>
-										</div>
-										<h5>Actions</h5>
-										<ul class="actions">
-											<li><a href="#" class="button primary">Default</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt">Default</a></li>
-										</ul>
-										<ul class="actions small">
-											<li><a href="#" class="button primary small">Small</a></li>
-											<li><a href="#" class="button small">Small</a></li>
-											<li><a href="#" class="button alt small">Small</a></li>
-										</ul>
-										<div class="row">
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary">Default</a></li>
-													<li><a href="#" class="button">Default</a></li>
-													<li><a href="#" class="button alt">Default</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6 col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary small">Small</a></li>
-													<li><a href="#" class="button small">Small</a></li>
-													<li><a href="#" class="button alt small">Small</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary fit">Default</a></li>
-													<li><a href="#" class="button fit">Default</a></li>
-													<li><a href="#" class="button alt fit">Default</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary small fit">Small</a></li>
-													<li><a href="#" class="button small fit">Small</a></li>
-													<li><a href="#" class="button alt small fit">Small</a></li>
-												</ul>
-											</div>
-										</div>
-									</section>
+/* Allow descriptions to use the full width */
+#research-details .features article .inner {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
 
-									<section>
-										<h4>Table</h4>
-										<h5>Default</h5>
-										<div class="table-wrapper">
-											<table>
-												<thead>
-													<tr>
-														<th>Name</th>
-														<th>Description</th>
-														<th>Price</th>
-													</tr>
-												</thead>
-												<tbody>
-													<tr>
-														<td>Item One</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Two</td>
-														<td>Vis ac commodo adipiscing arcu aliquet.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Three</td>
-														<td> Morbi faucibus arcu accumsan lorem.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Four</td>
-														<td>Vitae integer tempus condimentum.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Five</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-												</tbody>
-												<tfoot>
-													<tr>
-														<td colspan="2"></td>
-														<td>100.00</td>
-													</tr>
-												</tfoot>
-											</table>
-										</div>
+/* Additional figures inside descriptions */
+#research-details .features article .inner img {
+    display: block;
+    max-width: 650px;
+    width: 100%;
+    height: auto;
+    margin: 25px auto;
+}
 
-										<h5>Alternate</h5>
-										<div class="table-wrapper">
-											<table class="alt">
-												<thead>
-													<tr>
-														<th>Name</th>
-														<th>Description</th>
-														<th>Price</th>
-													</tr>
-												</thead>
-												<tbody>
-													<tr>
-														<td>Item One</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Two</td>
-														<td>Vis ac commodo adipiscing arcu aliquet.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Three</td>
-														<td> Morbi faucibus arcu accumsan lorem.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Four</td>
-														<td>Vitae integer tempus condimentum.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Five</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-												</tbody>
-												<tfoot>
-													<tr>
-														<td colspan="2"></td>
-														<td>100.00</td>
-													</tr>
-												</tfoot>
-											</table>
-										</div>
-									</section>
+/* Center any additional figures */
+#research-details .features article > img.image:not(:first-child) {
+    margin-top: 25px;
+}
+/* Fix database descriptions using only half the width */
 
-									<section>
-										<h4>Buttons</h4>
-										<ul class="actions">
-											<li><a href="#" class="button primary">Primary</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt">Alternate</a></li>
-										</ul>
-										<ul class="actions">
-											<li><a href="#" class="button primary large">Large</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt small">Small</a></li>
-										</ul>
-										<ul class="actions fit">
-											<li><a href="#" class="button primary fit">Fit</a></li>
-											<li><a href="#" class="button fit">Fit</a></li>
-											<li><a href="#" class="button alt fit">Fit</a></li>
-										</ul>
-										<ul class="actions fit small">
-											<li><a href="#" class="button primary fit small">Fit + Small</a></li>
-											<li><a href="#" class="button fit small">Fit + Small</a></li>
-											<li><a href="#" class="button alt fit small">Fit + Small</a></li>
-										</ul>
-										<ul class="actions">
-											<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-											<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-											<li><a href="#" class="button alt icon solid fa-check">Icon</a></li>
-										</ul>
-										<ul class="actions">
-											<li><span class="button primary disabled">Primary</span></li>
-											<li><span class="button disabled">Default</span></li>
-											<li><span class="button alt disabled">Alternate</span></li>
-										</ul>
-									</section>
+#three .resource-content .features article {
+    display: block !important;
+    width: 100%;
+}
 
-									<section>
-										<h4>Form</h4>
-										<form method="post" action="#">
-											<div class="row gtr-uniform">
-												<div class="col-6 col-12-xsmall">
-													<input type="text" name="demo-name" id="demo-name" value="" placeholder="Name" />
-												</div>
-												<div class="col-6 col-12-xsmall">
-													<input type="email" name="demo-email" id="demo-email" value="" placeholder="Email" />
-												</div>
-												<div class="col-12">
-													<select name="demo-category" id="demo-category">
-														<option value="">- Category -</option>
-														<option value="1">Manufacturing</option>
-														<option value="1">Shipping</option>
-														<option value="1">Administration</option>
-														<option value="1">Human Resources</option>
-													</select>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-													<label for="demo-priority-low">Low Priority</label>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-normal" name="demo-priority">
-													<label for="demo-priority-normal">Normal Priority</label>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-high" name="demo-priority">
-													<label for="demo-priority-high">High Priority</label>
-												</div>
-												<div class="col-6 col-12-medium">
-													<input type="checkbox" id="demo-copy" name="demo-copy">
-													<label for="demo-copy">Email me a copy of this message</label>
-												</div>
-												<div class="col-6 col-12-medium">
-													<input type="checkbox" id="demo-human" name="demo-human" checked>
-													<label for="demo-human">I am a human and not a robot</label>
-												</div>
-												<div class="col-12">
-													<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-												</div>
-												<div class="col-12">
-													<ul class="actions">
-														<li><input type="submit" value="Send Message" /></li>
-														<li><input type="reset" value="Reset" class="alt" /></li>
-													</ul>
-												</div>
-											</div>
-										</form>
-									</section>
+#three .resource-content .features article .inner {
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
 
-									<section>
-										<h4>Image</h4>
-										<h5>Fit</h5>
-										<span class="image fit"><img src="images/banner.jpg" alt="" /></span>
-										<div class="box alt">
-											<div class="row gtr-50 gtr-uniform">
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-											</div>
-										</div>
-										<h5>Left &amp; Right</h5>
-										<p><span class="image left"><img src="images/avatar.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-										<p><span class="image right"><img src="images/avatar.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-									</section>
+#three .resource-content .features article > img.image {
+    display: block;
+    float: none !important;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 0 auto 25px;
+}
+    </style>
+</head>
 
-								</div>
-							</section>
-						-->
 
-					</div>
+<body class="is-preload homepage">
 
-				<!-- Footer -->
-					<section id="footer">
-						<div class="container">
-							<ul class="copyright">
-								<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-								<p style = "font-size: 16px;"">Header image courtesy of NASA, ESA, CSA, and R. Crawford (STScI)</p>
-							</ul>
-						</div>
-					</section>
 
-			</div>
+<!-- =========================================
+     Sidebar
+     ========================================= -->
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+<section id="header">
 
-	</body>
+    <header>
+        <span class="image avatar">
+            <img src="images/Slack_Profile.jpg" alt="" />
+        </span>
+
+        <h1 id="logo" style="font-size: 25px;">
+            <a href="#one">Elijah Mullens</a>
+        </h1>
+
+        <p style="font-size: 14px;">Cornell University</p>
+        <p style="font-size: 14px;">PhD Candidate</p>
+    </header>
+
+
+    <nav id="nav">
+        <ul>
+            <li><a href="#one" class="active">Home</a></li>
+            <li><a href="#two">Research</a></li>
+            <li><a href="#three">Resources</a></li>
+            <li><a href="#four">About / CV</a></li>
+        </ul>
+    </nav>
+
+
+    <footer>
+        <ul class="icons">
+
+            <li>
+                <a href="https://github.com/elijah-mullens"
+                   class="icon brands fa-github">
+                    <span class="label">Github</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="mailto:eem85@cornell.edu"
+                   class="icon solid fa-envelope">
+                    <span class="label">Email</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="https://scholar.google.com/citations?user=lFbQhRIAAAAJ"
+                   class="icon solid fa-graduation-cap"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="label">Google Scholar</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="https://scixplorer.org/user/libraries/7qXTGLlXSpixJkNY-js12A"
+                   class="icon solid fa-book-open"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="label">SciX</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="documents/EEMullens_CV_122026.pdf"
+                   class="icon solid fa-file-alt"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="label">CV</span>
+                </a>
+            </li>
+
+        </ul>
+    </footer>
+
+</section>
+
+
+<!-- =========================================
+     Main Website
+     ========================================= -->
+
+<div id="wrapper">
+<div id="main">
+
+
+<!-- =========================================
+     Section One: Introduction
+     ========================================= -->
+
+<section id="one">
+
+    <div class="image main" data-position="center">
+        <img src="images/WASP-17b-banner.jpeg" alt="" />
+    </div>
+
+    <div class="container">
+
+        <header class="major">
+
+            <h2 style="color: gold">Elijah Mullens</h2>
+
+            <!-- Academic and Contact Links -->
+            <div class="profile-links">
+
+                <a href="documents/EEMullens_CV_122026.pdf"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="icon solid fa-file-alt"></i> CV
+                </a>
+
+                <a href="https://github.com/elijah-mullens"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="icon brands fa-github"></i> GitHub
+                </a>
+
+                <a href="mailto:eem85@cornell.edu">
+                    <i class="icon solid fa-envelope"></i> Email
+                </a>
+
+                <a href="https://scholar.google.com/citations?user=lFbQhRIAAAAJ"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="icon solid fa-graduation-cap"></i> Google Scholar
+                </a>
+
+                <a href="https://scixplorer.org/user/libraries/7qXTGLlXSpixJkNY-js12A"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="icon solid fa-book-open"></i> SciX
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <p style="color: white">
+            I am a final-year PhD candidate at Cornell University's Department of Astronomy interested in the characterization of exoplanets
+            via atmospheric retrievals, laboratory work, and forward models.
+        </p>
+
+        <p style="color: white">
+            I am passionate about developing open-source tools
+            and making astronomy accessible to the broader community.
+            Please feel free to reach out about my research, software,
+            or potential collaborations!
+        </p>
+
+    </div>
+</section>
+
+
+<!-- =========================================
+     Section Two: Research
+     ========================================= -->
+
+<section id="two">
+
+    <div class="container">
+
+        <h3 style="color: white">Research</h3>
+
+
+        <!-- Research Category Tabs -->
+
+        <div class="research-tabs" role="tablist"
+             aria-label="Research categories">
+
+            <button type="button"
+                    class="research-tab active"
+                    id="tab-clouds"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="clouds">
+                Exoplanet Atmosphere & Cloud Modeling
+            </button>
+
+            <button type="button"
+                    class="research-tab"
+                    id="tab-observations"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="observations"
+                    tabindex="-1">
+                Space Telescope Observation Interpretation
+            </button>
+
+            <button type="button"
+                    class="research-tab"
+                    id="tab-terrestrial"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="terrestrial"
+                    tabindex="-1">
+                Terrestrial World Modeling
+            </button>
+
+            <button type="button"
+                    class="research-tab"
+                    id="tab-other"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="other"
+                    tabindex="-1">
+                Other Research
+            </button>
+
+        </div>
+
+
+        <!-- =====================================
+             Exoplanet Atmosphere & Cloud Modeling
+             ===================================== -->
+
+        <div class="research-panel active"
+             id="clouds"
+             role="tabpanel"
+             aria-labelledby="tab-clouds">
+
+            <div class="research-grid">
+
+                <a href="#retrievals"
+                   class="research-tile"
+                   data-project="retrievals">
+                    <img src="images/research-focus/retrievals.png" alt="">
+                    <span>Atmospheric Cloud Retrievals</span>
+                </a>
+
+                <a href="#grain-directionality"
+                   class="research-tile"
+                   data-project="grain-directionality">
+                    <img src="images/research-focus/Sundog.png" alt="">
+                    <span>Crystalline Grain Directionality</span>
+                </a>
+
+                <a href="#laboratory"
+                   class="research-tile"
+                   data-project="laboratory">
+                    <img src="images/research-focus/LabWork.png" alt="">
+                    <span>Laboratory Silica Measurements</span>
+                </a>
+
+                <a href="#chemistry"
+                   class="research-tile"
+                   data-project="chemistry">
+                    <img src="images/research-focus/AtmosphericChemistry.png" alt="">
+                    <span>Ion- and Grain Chemistry</span>
+                </a>
+
+                <a href="#gcm"
+                   class="research-tile"
+                   data-project="gcm">
+                    <img src="images/research-focus/GCM.png" alt="">
+                    <span>Global Circulation Modeling</span>
+                </a>
+
+            </div>
+        </div>
+
+
+        <!-- =====================================
+             Space Telescope Observations
+             ===================================== -->
+
+        <div class="research-panel"
+             id="observations"
+             role="tabpanel"
+             aria-labelledby="tab-observations"
+             hidden>
+
+            <div class="research-grid">
+
+                <a href="#wasp17b"
+                   class="research-tile"
+                   data-project="wasp17b">
+                    <img src="images/research-focus/w17b.png" alt="">
+                    <span>Hot Jupiter WASP-17b</span>
+                </a>
+
+                <a href="#toi2490b"
+                   class="research-tile"
+                   data-project="toi2490b">
+                    <img src="images/research-focus/toi2490b.png" alt="">
+                    <span>Eccentric Brown Dwarf TOI-2490b</span>
+                </a>
+
+                <a href="#hst-survey"
+                   class="research-tile"
+                   data-project="hst-survey">
+                    <img src="images/research-focus/hubble.png" alt="">
+                    <span>Hubble Hot Jupiter Survey</span>
+                </a>
+
+                <a href="#collaborations"
+                   class="research-tile"
+                   data-project="collaborations">
+                    <img src="images/research-focus/collaborative.png" alt="">
+                    <span>Collaboratory Work</span>
+                </a>
+
+            </div>
+        </div>
+
+
+        <!-- =====================================
+             Terrestrial World Modeling
+             ===================================== -->
+
+        <div class="research-panel"
+             id="terrestrial"
+             role="tabpanel"
+             aria-labelledby="tab-terrestrial"
+             hidden>
+
+            <div class="research-grid">
+
+                <a href="#europa"
+                   class="research-tile"
+                   data-project="europa">
+                    <img src="images/research-focus/Europa.png" alt="">
+                    <span>Europa in the Post-Main-Sequence</span>
+                </a>
+
+                <a href="#rocky-worlds"
+                   class="research-tile"
+                   data-project="rocky-worlds">
+                    <img src="images/research-focus/RockyWorld.png" alt="">
+                    <span>Rocky Exoplanets in Thermal Emission</span>
+                </a>
+
+            </div>
+        </div>
+
+
+        <!-- =====================================
+             Other Research
+             ===================================== -->
+
+        <div class="research-panel"
+             id="other"
+             role="tabpanel"
+             aria-labelledby="tab-other"
+             hidden>
+
+            <div class="research-grid">
+
+                <a href="#ism"
+                   class="research-tile"
+                   data-project="ism">
+                    <img src="images/research-focus/ism.jpg" alt="">
+                    <span>Interstellar Medium Research</span>
+                </a>
+
+            </div>
+        </div>
+
+
+        <!-- =====================================
+             Expanded Research Descriptions
+             ===================================== -->
+
+        <div id="research-details" hidden>
+
+            <div class="research-details-header">
+
+                <h3 id="research-details-title"></h3>
+
+                <button type="button"
+                        id="close-research-details"
+                        aria-label="Close research description">
+                    &times;
+                </button>
+
+            </div>
+
+
+            <!-- Atmospheric Cloud Retrievals -->
+
+            <div class="project-content"
+                 id="project-retrievals"
+                 hidden>
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/Transmission-Clear-Gray-Silicates-PostRef_page-0001.jpg"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <h4 style="color: white">
+                                Atmospheric Retrievals with Mie Scattering Aerosols
+                            </h4>
+
+                            <p style="font-size: 19px; color: white">
+                                I was the lead developer of
+                                <a style="font-size: 19px; color: #5ccfb1"
+                                   target="_blank" rel="noopener noreferrer"
+                                   href="https://github.com/MartianColonist/POSEIDON/releases/tag/v1.2.0">POSEIDON v1.2</a>,
+                                which included Mie-scattering aerosols in transmission, thermal emission, and reflection geometries. 
+                            </p>
+
+                            <a style="font-size: 19px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://ui.adsabs.harvard.edu/abs/2024ApJ...977..105M/abstract">
+                                Implementation of Aerosol Mie Scattering in POSEIDON with Application to the Hot Jupiter HD 189733 b's Transmission, Emission, and Reflected Light Spectrum (Mullens et al. 2024)
+                            </a><br><br>
+
+                            <a style="font-size: 19px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://github.com/MartianColonist/POSEIDON">
+                                POSEIDON GitHub
+                            </a><br><br>
+
+                            <img src="images/Graphical Abstract.jpg"
+                                 alt="" class="center">
+
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+
+            <!-- Crystalline Grain Directionality -->
+
+            <div class="project-content"
+                 id="project-grain-directionality"
+                 hidden>
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/GrainDirectionalityPic.jpg"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <h4 style="color: white">
+                                Crystalline Grain Directionality
+                            </h4>
+
+                            <p style="font-size: 19px; color: white">
+                                I explored the observable effects of crystalline grain directionality in hot Jupiter atmospheres, utilizing the orientation-specific attenuation to probe for aerosol-wind interactions.
+                            </p>
+
+                            <p style="font-size: 19px; color: white">
+                                The same physical processes that produce beautiful optical phenomena such as sun dogs, crown flashes, 'fire rainbows', and moon halos can be detected in mid-infrared wavelengths to probe aerosol-atmospheric interactions. Alongside the paper below
+                                <a style="font-size: 19px; color: #5ccfb1"
+                                   target="_blank" rel="noopener noreferrer"
+                                   href="https://github.com/MartianColonist/POSEIDON/releases/tag/v1.3.1">POSEIDON v1.3.1</a>
+                                was released, which I was the lead developer on.
+                            </p>
+
+                            <a style="font-size: 19px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://ui.adsabs.harvard.edu/abs/2025ApJ...988L..43M/abstract">
+                                Silicate Sundogs: Probing the Effects of Grain Directionality in Exoplanet Observations (Mullens & Lewis 2025)
+                            </a><br><br>
+
+                        </div>
+
+                        <img src="images/AlignedCrystalExamples_lower_res.jpg"
+                             alt="" class="image">
+
+                    </article>
+                </div>
+            </div>
+
+
+            <!-- Laboratory Silica Measurements -->
+
+            <div class="project-content"
+                 id="project-laboratory"
+                 hidden>
+
+                <p style="color: white">
+                    Work in Progress: I have measured temperature-dependent optical properties of silica and am applying it to JWST data of hot Jupiters. 
+                </p>
+
+            </div>
+
+
+            <!-- Ion- and Grain Chemistry -->
+
+            <div class="project-content"
+                 id="project-chemistry"
+                 hidden>
+
+                <p style="color: white">
+                    Work in Progress: I am exploring the combined impact of ion- and grain-chemistry in hot Jupiter atmospheres. 
+                </p>
+
+            </div>
+
+
+            <!-- Global Circulation Modeling -->
+
+            <div class="project-content"
+                 id="project-gcm"
+                 hidden>
+
+                <p style="color: white">
+                    Work in Progress: I am a lead developer for PADDLE, an upcoming open-source, non-hydrostatic GCM code. 
+                </p>
+
+            </div>
+
+
+            <!-- WASP-17b -->
+
+            <div class="project-content"
+                 id="project-wasp17b"
+                 hidden>
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/Retrieval-Figure.jpg"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <h4 style="color: white">
+                                WASP-17b JWST Observations
+                            </h4>
+
+                            <p style="font-size: 19px; color: white">
+                                I am the retrieval lead for the WASP-17b transmission analyses part of the Deep Reconnaissance of Exoplanet Atmospheres through Multi-instrument Spectroscopy (DREAMS) program
+                                where POSEIDON was utilized to detect SiO2 crystals in the atmosphere of WASP-17b.
+                            </p>
+
+                            <a style="font-size: 19px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://ui.adsabs.harvard.edu/abs/2023ApJ...956L..32G/abstract">
+                                JWST-TST DREAMS: Quartz Clouds in the Atmosphere of WASP-17b (Grant et al. 2023)
+                            </a><br><br>
+
+                            <a style="font-size: 19px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://ui.adsabs.harvard.edu/abs/2025AJ....169...86L/abstract">
+                                JWST-TST DREAMS: A Precise Water Abundance for Hot Jupiter WASP-17b from the NIRISS SOSS Transmission Spectrum (Louie et al. 2025)
+                            </a><br><br>
+
+                            <p style="font-size: 19px; color: white">
+                                Work in Progress: I am the PI for JWST Cycle 4 GO 8309: It’s (poly)Morphin’ Time! Solving the quartz quandary of WASP-17b.
+                            </p>
+
+                            <a style="font-size: 16px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://www.stsci.edu/jwst/science-execution/program-information?id=8309">
+                                &#x2937; Program Information
+                            </a><br><br>
+
+                            <img src="images/polymorphin.jpg"
+                                 alt="" class="center">
+
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+
+            <!-- TOI-2490b -->
+
+            <div class="project-content"
+                 id="project-toi2490b"
+                 hidden>
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/BDBroiler.jpg"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <h4 style="color: white">
+                                Eccentric Objects
+                            </h4>
+
+                            <p style="font-size: 19px; color: white">
+                                Eccentric objects provide a nature-given laboratory to explore how atmospheric chemistry, cloud formation/sublimation, and dynamics react to changing incident stellar radiation. These objects also experience tidal heating that allow us to probe the interior structure of these objects.
+                            </p>
+
+                            <p style="font-size: 19px; color: white">
+                                My current research focuses on exploring eccentric transiting brown dwarfs and sub-Neptunes.
+                            </p>
+
+                            <p style="font-size: 19px; color: white">
+                                Work in Progress: I am the PI for JWST Cycle 4 GO 7686: Brown Dwarf Broiler: Probing Chemical Quenching and Heat Redistribution in a Highly-Eccentric Brown Dwarf.
+                            </p>
+
+                            <a style="font-size: 16px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://www.stsci.edu/jwst/science-execution/program-information?id=7686">
+                                &#x2937; Program Information
+                            </a><br>
+
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+
+            <!-- Hubble Hot Jupiter Survey -->
+
+            <div class="project-content"
+                 id="project-hst-survey"
+                 hidden>
+
+                <p style="color: white">
+                    Work in Progress: I am Co-PI of HST Cycle 34 GO 18422: The Forest and the Trees: Revealing the Silicon Vapor-Aerosol Transition Through G280 and E230M Spectroscopy with observations to begin in 2027.
+                </p>
+				<a style="font-size: 16px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://www.stsci.edu/hst-program-info/program/?program=18422">
+                                &#x2937; Program Information
+                            </a><br>
+
+            </div>
+
+
+            <!-- Collaboratory Work -->
+
+<!-- =========================================
+     Collaboratory Work
+     ========================================= -->
+
+<div class="project-content"
+     id="project-collaborations"
+     hidden>
+
+    <!-- Featured Collaborations -->
+
+    <h4 style="color: white">Featured Co-Authored Works</h4>
+
+
+    <!-- WD 1856b -->
+
+	<img src="images/noirlab2023a.jpg"
+		style="display: block; width: 100%; max-width: 650px; height: auto; margin: 0 auto 25px;">
+
+    <h4 style="color: #5ccfb1">
+        WD 1856b: JWST Atmospheric Retrievals
+    </h4>
+
+    <p style="font-size: 19px; color: white">
+        I contributed to the atmospheric characterization of
+        WD 1856b by performing Mie-scattering atmospheric
+        retrievals with POSEIDON. This work helped investigate
+        the atmospheric properties of a giant planet orbiting
+        a white dwarf.
+    </p>
+
+    <a style="font-size: 19px; color: #5ccfb1"
+       target="_blank" rel="noopener noreferrer"
+       href="https://www.nature.com/articles/s41586-026-10514-7">
+        &#x2937; Aerosols and hydrocarbons in the atmosphere
+        of a white dwarf planet (MacDonald et al. 2026)
+    </a><br>
+
+    <a style="font-size: 16px; color: #5ccfb1"
+       target="_blank" rel="noopener noreferrer"
+       href="https://www.stsci.edu/contents/news-releases/2026/news-2026-121">
+        &#x2937; STScI Press Release
+    </a>
+
+
+    <hr style="border-color: #444; margin: 35px 0;">
+
+    <!-- Habitable Worlds Observatory -->
+
+	<img src="images/ExoEarth_reflection_retrieval-2.png"
+		style="display: block; width: 100%; max-width: 650px; height: auto; margin: 0 auto 25px;">
+
+    <h4 style="color: #5ccfb1">
+        Habitable Worlds Observatory: Reflected-Light Modeling
+    </h4>
+
+    <p style="font-size: 19px; color: white">
+        I contributed to Habitable Worlds Observatory (HWO) preliminary research
+		through the surface reflection
+        capabilities I developed for POSEIDON v1.4 as part of
+        Mullens et al. 2026. These capabilities were
+        used to simulate reflected-light observations of
+        Earth-like planets and investigate degeneracies between
+        planetary surface properties, atmospheric composition,
+        and cloud coverage.
+    </p>
+
+    <a style="font-size: 19px; color: #5ccfb1"
+       target="_blank" rel="noopener noreferrer"
+       href="https://arxiv.org/abs/2603.25694">
+        &#x2937; Identifying Surface Degeneracies in Single-Visit
+        Reflected Light Observations of Modern Earth using the
+        Habitable Worlds Observatory (Zelakiewicz et al. 2026)
+    </a>
+
+
+    <hr style="border-color: #444; margin: 35px 0;">
+
+
+    <!-- Approved Co-I Programs -->
+
+    <h4 style="color: white">
+        Approved Co-Investigator Observing Programs
+    </h4>
+
+    <p style="font-size: 19px; color: white">
+        I am a Co-Investigator on several approved JWST and HST
+        observing programs: 
+    </p>
+
+    <ul style="color: white; font-size: 18px;">
+
+        <li>
+            <strong>HST GO 18381</strong>:
+            Mapping the Transition from Cloudy to Cloud-Free Atmospheres with NUV-Optical Transit Spectra of Three Giant Planets
+            (PI: Lothringer)
+        </li>
+
+        <li>
+            <strong>JWST GO 12237</strong>:
+            A Definitive Transmission Survey of the Atmosphere of 55 Cnc e
+            (PI: Boehm)
+        </li>
+
+        <li>
+            <strong>JWST GO 10290</strong>:
+            Mistaken Identity? Resolving Ultra-hot Jupiter NUV Absorption to Measure Refractory-to-Volatile Ratio
+            (PI: Lothringer)
+        </li>
+
+        <li>
+            <strong>JWST GO 09033</strong>:
+            By the Ashes of Stars: A Chemical Census of a White Dwarf Planet
+            (PI: MacDonald)
+        </li>
+
+        <li>
+            <strong>JWST GO 08441</strong>:
+            The Cold Worlds Spectral Library
+            (PI: Faherty)
+        </li>
+
+        <li>
+            <strong>JWST GO 07849</strong>:
+            Meeting their Match: Measuring Cloudy Hot Jupiter Counterparts to Understand the Silicate Cloud Regime with JWST/MIRI
+            (PI: Moran, Alderson)
+        </li>
+
+    </ul>
+
+    <p style="font-size: 19px; color: white">
+        See other tabs for my PI-ed programs.
+    </p>
+
+
+    <hr style="border-color: #444; margin: 35px 0;">
+
+
+    <!-- Additional Publications -->
+
+<!-- Additional Collaborative Publications -->
+
+<!-- =========================================
+     Additional Collaborative Publications
+     ========================================= -->
+
+<h4 style="color: white">
+    Additional Collaborative Publications
+</h4>
+
+
+<!-- DREAMS Collaboration -->
+
+<h5 style="color: white">Hot Jupiter WASP-17b</h5>
+
+<ul style="color: white; font-size: 17px;">
+
+    <li>
+        Grant et al. (2023):
+        <a href="https://doi.org/10.3847/2041-8213/acfc3b"
+           target="_blank" rel="noopener noreferrer">
+            JWST-TST DREAMS: Quartz Clouds in the Atmosphere of WASP-17b
+        </a>
+    </li>
+
+    <li>
+        Valentine et al. (2024):
+        <a href="https://doi.org/10.3847/1538-3881/ad5c61"
+           target="_blank" rel="noopener noreferrer">
+            JWST-TST DREAMS: Nonuniform Dayside Emission for WASP-17b from MIRI/LRS
+        </a>
+    </li>
+
+    <li>
+        Gressier et al. (2025):
+        <a href="https://doi.org/10.3847/1538-3881/ad97bf"
+           target="_blank" rel="noopener noreferrer">
+            JWST-TST DREAMS: A Supersolar Metallicity in WASP-17 b’s Dayside Atmosphere from NIRISS SOSS Eclipse Spectroscopy
+        </a>
+    </li>
+
+    <li>
+        Louie et al. (2025):
+        <a href="https://ui.adsabs.harvard.edu/abs/2025AJ....169...86L/abstract"
+           target="_blank" rel="noopener noreferrer">
+            JWST-TST DREAMS: A Precise Water Abundance for Hot Jupiter WASP-17b from the NIRISS SOSS Transmission Spectrum
+        </a>
+    </li>
+
+    <li>
+        Lustig-Yaeger et al. (2025):
+        <a href="https://doi.org/10.3847/2041-8213/ae17ae"
+           target="_blank" rel="noopener noreferrer">
+            JWST-TST DREAMS: The Nightside Emission and Chemistry of WASP-17b
+        </a>
+    </li>
+
+    <li>
+        Alderson et al. (2026):
+        <a href="https://doi.org/10.1038/s41550-026-02986-4"
+           target="_blank" rel="noopener noreferrer">
+            A spatial map of the atmospheric limb of a hot Jupiter
+        </a>
+    </li>
+
+</ul>
+
+
+<h5 style="color: white">Warm Neptune HAT-P-26b</h5>
+
+<ul style="color: white; font-size: 17px;">
+
+    <li>
+        Gressier et al. (2025):
+        <a href="https://doi.org/10.3847/1538-3881/ae0929"
+           target="_blank" rel="noopener noreferrer">
+            JWST-TST DREAMS: Sulfur Dioxide in the Atmosphere of the Neptune-mass Planet HAT-P-26 b from NIRSpec G395H Transmission Spectroscopy
+        </a>
+    </li>
+
+    <li>
+        Sotzen et al. (2025):
+        <a href="https://doi.org/10.3847/2515-5172/ae2fdc"
+           target="_blank" rel="noopener noreferrer">
+            Non-detection of Nightside Emission from HAT-P-26b due to Stellar Contamination
+        </a>
+    </li>
+
+</ul>
+
+
+<h5 style="color: white">Rocky World TRAPPIST-1e</h5>
+
+<ul style="color: white; font-size: 17px;">
+
+    <li>
+        Espinoza et al. (2025):
+        <a href="https://doi.org/10.3847/2041-8213/adf42e"
+           target="_blank" rel="noopener noreferrer">
+            JWST-TST DREAMS: NIRSpec/PRISM Transmission Spectroscopy of the Habitable Zone Planet TRAPPIST-1 e
+        </a>
+    </li>
+
+    <li>
+        Glidden et al. (2025):
+        <a href="https://doi.org/10.3847/2041-8213/adf62e"
+           target="_blank" rel="noopener noreferrer">
+            JWST-TST DREAMS: NIRSpec/PRISM Transmission Spectroscopy of the Habitable Zone Planet TRAPPIST-1 e
+        </a>
+    </li>
+
+</ul>
+
+
+<h5 style="color: white">Others</h5>
+
+<ul style="color: white; font-size: 17px;">
+
+    <li>
+        Meynardie et al. (2025):
+        <a href="https://doi.org/10.3847/1538-4357/ae0ad0"
+           target="_blank" rel="noopener noreferrer">
+            Ross 458 C: Gas Giant or Brown Dwarf?
+        </a>
+    </li>
+
+    <li>
+        Chubb et al. (2026):
+        <a href="https://doi.org/10.3847/1538-3881/ae75de"
+           target="_blank" rel="noopener noreferrer">
+            Magnesium Silicate Clouds in the Atmosphere of HD 209458b from a Rule-based Tree-structured Data Reduction
+        </a>
+    </li>
+
+    <li>
+        Glidden et al. (2026):
+        <a href="https://doi.org/10.3847/2041-8213/ae9b0a"
+           target="_blank" rel="noopener noreferrer">
+Leveraging Impact Parameter to Mitigate the Transit Light Source Effect: Early Insights from TRAPPIST-1
+        </a>
+    </li>
+
+</ul>
+
+</div>
+
+
+            <!-- Europa -->
+
+            <div class="project-content"
+                 id="project-europa"
+                 hidden>
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/Full-Model-Assumption-Plot-Europa.jpg"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <h4 style="color: white">
+                                Post Main Sequence
+                            </h4>
+
+                            <p style="font-size: 19px; color: white">
+                                Most stars with exoplanets will evolve through the red giant branch and end up as a white dwarf. I am interested in exploring the surface and atmospheric evolution of objects during and after the post main sequence by forward modeling of Solar System objects and fitting JWST spectra of exoplanets around white dwarfs.
+                            </p>
+
+                            <p style="font-size: 19px; color: white">
+                                I developed a code to model the 2D surface evolution of the icy moon Europa during the red giant branch to study if it can retain its surface water during and after the post main sequence.
+                            </p>
+
+                            <a style="font-size: 19px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://ui.adsabs.harvard.edu/abs/2025MNRAS.tmp..781M/abstract">
+                                Life after death: Europa in the evolving Habitable Zone of a Red Sun (Mullens et al. 2024)
+                            </a><br><br>
+
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+
+            <!-- Rocky Exoplanets -->
+
+            <div class="project-content"
+                 id="project-rocky-worlds"
+                 hidden>
+
+				<img src="images/CLR_Retrievals_4.png"
+					alt="Rocky exoplanet atmospheric retrieval results"
+					style="display: block; width: 100%; max-width: 650px; height: auto; margin: 0 auto 25px;">
+
+				<div class="inner">
+
+                            <h4 style="color: white">
+                                Rocky Exoplanet Thermal Emission
+                            </h4>
+
+                <p style="color: white">
+                    Planetary surfaces have wavelength-dependent albedos, which can both impact atmospheric inferences and be used to detect specific surface geologies. 
+                </p>
+
+				<p style="font-size: 19px; color: white">
+					I was the lead developer of
+					<a style="font-size: 19px; color: #5ccfb1"
+						target="_blank" rel="noopener noreferrer"
+						href="https://github.com/MartianColonist/POSEIDON/releases/tag/v1.4.0">POSEIDON v1.4</a>,
+					which included thermally emitting and reflecting surfaces for forward models and retrievals of rocky planets.
+				</p>
+
+				<a style="font-size: 19px; color: #5ccfb1"
+					target="_blank" rel="noopener noreferrer"
+					href="https://scixplorer.org/abs/2026arXiv260500700M/abstract">
+					The Rocky Planet Picture Show: Implementation of Surface Reflection and Emission in with Application to and Interpretation of JWST Data (Mullens et al. 2026)
+				</a><br><br>
+				</div>
+            </div>
+
+
+            <!-- Interstellar Medium -->
+
+            <div class="project-content"
+                 id="project-ism"
+                 hidden>
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/Website-Pictures-2.jpg"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <h4 style="color: white">
+                                ISM Simulation Analysis
+                            </h4>
+
+                            <p style="font-size: 19px; color: white">
+                                I developed a pipeline that automatically fits 3-dimension radial density profiles of molecular clouds in ISM observations and simulations.
+                            </p>
+
+                            <a style="font-size: 19px; color: #5ccfb1"
+                               target="_blank" rel="noopener noreferrer"
+                               href="https://ui.adsabs.harvard.edu/abs/2024ApJ...966..127M/abstract">
+                                Characterizing the 3D Structure of Molecular Cloud Envelopes in the Cloud Factory Simulations (Mullens et al. 2024)
+                            </a><br><br>
+
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+
+        </div> <!-- End Expanded Research Descriptions -->
+
+    </div> <!-- End Research Container -->
+
+</section> <!-- End Research Section -->
+
+<!-- =========================================
+     Section Three: Resources
+     ========================================= -->
+
+<section id="three">
+
+    <div class="container">
+
+        <h3 style="color: white">Resources</h3>
+
+
+        <!-- Aerosol Database -->
+
+        <details class="resource-section">
+
+            <summary>Aerosol and Refractive Index Database</summary>
+
+            <div class="resource-content">
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/Transmission-Cloud-Exploration-new.jpg"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <p style="font-size: 19px; color: white">
+                                I developed an open-source aerosol database with refractive indices, precomputed aerosol cross sections, and precomputed scattering properties. Additionally, I developed code that precomputes aerosol properties using multiprocessing (see Tutorials below).
+                            </p>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://zenodo.org/records/15711943">
+                                &#x2937; Precomputed Aerosol Database Download (Zenodo containing precomputed databases and refractive index txt files)
+                            </a><br><br>
+
+                            <p style="font-size: 19px; color: white">
+                                Aerosol Database Links (released concurrently with POSEIDON v1.2, includes aerosols relevant for all atmospheric temperatures)
+                            </p>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://poseidon-retrievals.readthedocs.io/en/latest/content/opacity_database_aerosol.html">
+                                &#x2937; Aerosol Database Online Documentation (POSEIDON ReadTheDocs Table)
+                            </a><br>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="./documents/aerosol_database.pdf">
+                                &#x2937; Aerosol Database PDF Documentation (Refractive Index Citations and Cross Section Previews)
+                            </a><br>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://github.com/MartianColonist/POSEIDON/tree/main/POSEIDON/reference_data/refractive_indices_txt_files">
+                                &#x2937; Refractive Index Files (txt files, GitHub)
+                            </a><br>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://poseidon-retrievals.readthedocs.io/en/latest/_static/Aerosol-Database-Readme.txt">
+                                &#x2937; Refractive Index File Descriptions (Detailed description of how lab data was taken of refractive indices)
+                            </a><br><br>
+
+                            <p style="font-size: 19px; color: white">
+                                POSEIDON v1.3.1's release included 144 new temperature and directional dependent aerosols relevant for hot Jupiter and brown dwarf atmospheres.
+                            </p>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://poseidon-retrievals.readthedocs.io/en/latest/content/opacity_database_aerosol.html#optional-aerosol-directionality-temperature-dependence-database">
+                                &#x2937; Directional and Temperature Dependent Aerosol Online Documententation (POSEIDON ReadTheDocs Table)
+                            </a><br>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="./documents/Aerosol-Directional-Temperature-Dependent-References.pdf">
+                                &#x2937; Directional and Temperature Dependent Aerosol PDF Documententation (Refractive Index Citations and Cross Section Previews)
+                            </a><br>
+
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </details>
+
+        <details class="resource-section">
+
+            <summary>Surface Albedo Database</summary>
+
+            <div class="resource-content">
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/Basaltic_Surfaces.png"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <p style="font-size: 19px; color: white">
+                                I developed an open-source surface albedo database with directional-hemispheric albedos. 
+                            </p>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://zenodo.org/records/24897583">
+                                &#x2937; Albedo Database (Zenodo containing albedo txt files)
+                            </a><br><br>
+
+                            <p style="font-size: 19px; color: white">
+                                Albedo Database Links (released concurrently with POSEIDON v1.4, includes albedos relevant for many rocky planet surfaces)
+                            </p>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://poseidon-retrievals.readthedocs.io/en/latest/content/albedo_database.html">
+                                &#x2937; Albedo Database Online Documentation (POSEIDON ReadTheDocs Table)
+                            </a><br>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="./documents/GeologySupplementaryMaterial.pdf">
+                                &#x2937; Supplmenetary Material to Provide Geologic Context (Taken from Appendix to Mullens et al. 2026)
+                            </a><br>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://github.com/MartianColonist/POSEIDON/tree/main/POSEIDON/reference_data/surface_reflectivities_txt_files">
+                                &#x2937; Surface Albedo Index Files (txt files, GitHub)
+                            </a><br>
+
+                            <a target="_blank" rel="noopener noreferrer"
+                               href="https://github.com/MartianColonist/POSEIDON/blob/main/POSEIDON/reference_data/surface_reflectivities_txt_files/surface_reflectivity_readme.txt">
+                                &#x2937; Surface Albedo File Descriptions
+                            </a><br><br>
+
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </details>
+
+
+        <!-- Open-Source Code -->
+
+        <details class="resource-section">
+
+            <summary>Open-Source Code & Tutorials</summary>
+
+            <div class="resource-content">
+
+                <h4 style="color: white">POSEIDON v1.2 Tutorials</h4>
+
+                <p style="color: white">
+                    Tutorial Notebooks I developed for POSEIDON v1.2:
+                </p>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/transmission_clouds.html#"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Clouds in Transmission Spectra
+                </a><br>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/emission_scattering.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Thermal Scattering
+                </a><br>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/reflection.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Reflection in Hot Jupiters
+                </a><br>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/brown_dwarf.html#A-Y-Dwarf-with-Scattering-Clouds"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; A Y-Dwarf with Scattering Clouds
+                </a><br>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/PT_profiles.html#"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Pressure-Temperature Profiles
+                </a><br>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/transmission_contributions.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Transmission Spectra Model Visuals
+                </a><br>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/emission_contributions.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Emission Spectra Model Visuals
+                </a><br>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/advanced_visuals.html#"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Analysing and Visualising Retrieval Results
+                </a><br><br>
+
+
+                <h4 style="color: white">POSEIDON v1.3.1 Tutorials</h4>
+
+                <p style="color: white">
+                    Tutorial Notebooks I developed for POSEIDON v1.3.1:
+                </p>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/aerosol_advanced_directionality.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Aerosols Advanced: Crystalline Aerosol Directionality and Temperature Dependence
+                </a><br>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/reflection_emission_advanced_aerosols.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Aerosols Advanced: Overlapping Aerosol Species + 2 Aerosol Species Patchy Clouds
+                </a><br><br>
+
+                <h4 style="color: white">POSEIDON v1.4 Tutorials</h4>
+
+                <p style="color: white">
+                    Tutorial Notebooks I developed for POSEIDON v1.4:
+                </p>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/reflection_emission_surfaces.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Rocky Planets with Reflecting and Emitting Surfaces
+                </a><br>
+
+				<a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/retrieval_emission_bare_rocky_planet.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Thermal Emission Retrievals of Bare Rocky Exoplanets
+                </a><br>
+
+				<a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/reflection_hwo.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Simulating Habitable Worlds Observatory Reflection Spectra
+                </a><br>
+
+				<a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/reflection_emission_advanced_shiny_gray_decks.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Advanced: Shiny Gray Decks in Eclipse Geometry
+
+                </a><br>
+
+                <h4 style="color: white">Aerosol Database Tutorial</h4>
+
+                <p style="color: white">
+                    Tutorial Notebook I developed for the Aerosol Database:
+                </p>
+
+                <a href="https://poseidon-retrievals.readthedocs.io/en/latest/content/notebooks/aerosol_database.html"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Making an Aerosol Database
+                </a><br><br>
+
+
+                <h4 style="color: white">ISM Pipeline</h4>
+
+                <p style="color: white">
+                    GitHub for ISM Pipeline (w/ Tutorial Notebooks):
+                </p>
+
+                <a href="https://github.com/elijah-mullens/Skeletonizing-and-Analyzing-Pipeline-for-3D-Interstellar-Cloud-Ensembles"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; ISM Pipeline GitHub
+                </a>
+
+            </div>
+        </details>
+
+
+        <!-- Zenodo Repositories -->
+
+        <details class="resource-section">
+
+            <summary>Zenodo Repositories</summary>
+
+            <div class="resource-content">
+
+                <p style="color: white">
+                    Zenodo Repositories for Papers:
+                </p>
+
+                <a href="https://zenodo.org/records/13755771"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; POSEIDON v1.2 Paper Zenodo
+                </a><br>
+
+                <a href="https://zenodo.org/records/15712070"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Silicate Sundog Paper Zenodo
+                </a><br>
+
+                <a href="https://zenodo.org/records/24897583"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; POSEIDON v1.4 Paper Zenodo
+                </a><br>
+
+                <a href="https://zenodo.org/records/15375314"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Europa in a Red Sun Paper Zenodo (includes Simulation Code)
+                </a><br>
+
+                <a href="https://zenodo.org/records/10157333"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; ISM Paper Zenodo
+                </a><br>
+
+            </div>
+        </details>
+
+    </div>
+</section>
+
+
+
+<!-- =========================================
+     Section Four: About / CV
+     ========================================= -->
+
+<section id="four">
+
+    <div class="container">
+
+        <h3 style="color: white">About / CV</h3>
+
+
+        <!-- Biography -->
+
+        <details class="resource-section">
+
+            <summary>Biography</summary>
+
+            <div class="resource-content">
+
+                <p style="font-size: 19px; color: white">
+                    I grew up in the panhandle of Florida on the 'Forgotten Coast' and received a B.S. in Mathematics, Physics, and Astrophysics (with a minor in Japanese) from the University of Florida in 2021, completing a portion of my degree in an exchange program at Nagoya University (名古屋大学). During my gap year, between undergraduate and graduate school, I worked as a planetarium instructor where I gave talks and demonstrations to young students and the general public on topics ranging from local astronomy to the basics of general relativity. I recieved my M.S. from Cornell University in 2024.
+                </p>
+
+                <p style="font-size: 19px; color: white">
+                    All of the code I develop for my research is open-source and linked below, with multiple user-friendly tutorials. Please feel free to reach out if you have any questions about my projects or open-source codes below, or if you want to collaborate!
+                </p>
+
+            </div>
+        </details>
+
+
+        <!-- Press and Outreach -->
+
+        <details class="resource-section">
+
+            <summary>Press & Outreach</summary>
+
+            <div class="resource-content">
+
+                <div class="features">
+                    <article>
+
+                        <img src="images/IMG_7104.jpg"
+                             alt="" class="image">
+
+                        <div class="inner">
+
+                            <h4 style="color: white">Outreach</h4>
+
+                            <p style="font-size: 19px; color: white">
+                                During my gap year I worked as a planetarium instructor, and as a graduate student I have volunteered to make and give presentations with demos about exoplanets to public schools. I am currently working on a project that promotes outreach in rural areas in the northeastern and southern United States.
+                            </p>
+
+                        </div>
+                    </article>
+                </div>
+
+
+                <h4 style="color: white">Press Coverage</h4>
+
+                <a href="https://www.nasa.gov/missions/webb/webb-detects-tiny-quartz-crystals-in-the-clouds-of-a-hot-gas-giant/"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; NASA Press Release for WASP-17b Quartz Clouds
+                </a><br>
+
+                <a href="https://research.astro.cornell.edu/news/cornell-astronomers-win-time-james-webb-space-telescope"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Cornell Chronicle Article about JWST Cycle 4 Accepted Proposals
+                </a><br>
+
+                <a href="https://www.space.com/astronomy/when-the-sun-dies-could-life-survive-on-the-jupiter-ocean-moon-europa"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Space Article about Europa in a Red Sun
+                </a><br>
+
+                <a href="https://www.universetoday.com/articles/will-europa-become-a-habitable-world-when-the-sun-becomes-a-red-giant"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Universe Today Article about Europa in a Red Sun
+                </a><br>
+
+                <a href="https://news.cornell.edu/stories/2025/07/sun-dogs-other-celestial-effects-could-appear-alien-skies"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Cornell Chronicle Article about Silicate Sundogs
+                </a><br>
+
+                <a href="https://www.13abc.com/2025/08/28/moment-science-sun-dogs-are-possible-other-planets-new-study-suggests/"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; ABC News Interview about Silicate Sundogs
+                </a><br>
+
+            </div>
+        </details>
+
+
+        <!-- Curriculum Vitae -->
+
+        <details class="resource-section">
+
+            <summary>Curriculum Vitae & Academic Profiles</summary>
+
+            <div class="resource-content">
+
+                <p style="font-size: 19px; color: white">
+                    You can find my long CV
+                    <a href="./documents/EEMullens_CV_122026.pdf"
+                       target="_blank" rel="noopener noreferrer">
+                        here (Updated 12/2026).
+                    </a>
+                </p>
+
+                <a href="https://scixplorer.org/user/libraries/q1Xy6NrSQQOX5rgkMws0yw"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; SciX First Author / Lead Modeler Papers
+                </a><br>
+
+                <a href="https://scixplorer.org/user/libraries/7qXTGLlXSpixJkNY-js12A"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; SciX All Papers
+                </a><br>
+
+                <a href="https://scholar.google.com/citations?user=lFbQhRIAAAAJ"
+                   target="_blank" rel="noopener noreferrer">
+                    &#x2937; Google Scholar
+                </a><br>
+
+            </div>
+        </details>
+
+    </div>
+</section>
+
+<!-- =========================================
+     Footer
+     ========================================= -->
+
+<section id="footer" style="background-color: #131313; border-top: none;">
+
+    <div class="container">
+
+        <ul class="copyright">
+            <li>&copy; Elijah Mullens. All rights reserved.</li>
+            <li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+        </ul>
+
+        <p style="font-size: 16px;">
+            Header image courtesy of NASA, ESA, CSA, and R. Crawford (STScI)
+        </p>
+
+    </div>
+</section>
+
+
+</div> <!-- End Main -->
+</div> <!-- End Wrapper -->
+
+
+<!-- =========================================
+     Scripts
+     ========================================= -->
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+
+<!-- Research Category Tabs -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const tabs = Array.from(document.querySelectorAll(".research-tab"));
+    const panels = document.querySelectorAll(".research-panel");
+
+    function activateTab(selectedTab) {
+
+        tabs.forEach(function (tab) {
+            const isActive = tab === selectedTab;
+
+            tab.classList.toggle("active", isActive);
+            tab.setAttribute("aria-selected", String(isActive));
+            tab.tabIndex = isActive ? 0 : -1;
+        });
+
+        panels.forEach(function (panel) {
+            const isActive =
+                panel.id === selectedTab.getAttribute("aria-controls");
+
+            panel.classList.toggle("active", isActive);
+            panel.hidden = !isActive;
+        });
+    }
+
+    tabs.forEach(function (tab, index) {
+
+        tab.addEventListener("click", function () {
+            activateTab(tab);
+        });
+
+        tab.addEventListener("keydown", function (event) {
+
+            let nextIndex = index;
+
+            if (event.key === "ArrowRight") {
+                nextIndex = (index + 1) % tabs.length;
+            } else if (event.key === "ArrowLeft") {
+                nextIndex = (index - 1 + tabs.length) % tabs.length;
+            } else if (event.key === "Home") {
+                nextIndex = 0;
+            } else if (event.key === "End") {
+                nextIndex = tabs.length - 1;
+            } else {
+                return;
+            }
+
+            event.preventDefault();
+            activateTab(tabs[nextIndex]);
+            tabs[nextIndex].focus();
+        });
+
+    });
+
+});
+</script>
+
+
+<!-- Expanded Research Description Functionality -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const details = document.getElementById("research-details");
+    const title = document.getElementById("research-details-title");
+    const closeButton = document.getElementById("close-research-details");
+
+    const tiles = Array.from(document.querySelectorAll(".research-tile"));
+
+    function showProject(projectId, scrollToDetails = true) {
+
+        const tile = tiles.find(function (item) {
+            return item.dataset.project === projectId;
+        });
+
+        const content = document.getElementById("project-" + projectId);
+
+        if (!tile || !content) return;
+
+        // Select the correct research category.
+        const category = tile.closest(".research-panel");
+
+        const tab = document.querySelector(
+            '.research-tab[aria-controls="' + category.id + '"]'
+        );
+
+        if (tab && tab.getAttribute("aria-selected") !== "true") {
+            tab.click();
+        }
+
+        // Display only the selected project.
+        document.querySelectorAll(".project-content").forEach(function (panel) {
+            panel.hidden = panel !== content;
+        });
+
+        title.textContent = tile.querySelector("span").textContent;
+
+        details.hidden = false;
+
+        if (scrollToDetails) {
+            requestAnimationFrame(function () {
+                details.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            });
+        }
+    }
+
+    // Open a project when its image is clicked.
+    tiles.forEach(function (tile) {
+
+        tile.addEventListener("click", function (event) {
+            event.preventDefault();
+
+            const projectId = tile.dataset.project;
+
+            showProject(projectId);
+
+            history.replaceState(null, "", "#" + projectId);
+        });
+
+    });
+
+    // Close the expanded description.
+    closeButton.addEventListener("click", function () {
+        details.hidden = true;
+    });
+
+    // Close the description when changing research categories.
+    document.querySelectorAll(".research-tab").forEach(function (tab) {
+        tab.addEventListener("click", function () {
+            details.hidden = true;
+        });
+    });
+
+    // Support direct links to individual projects.
+    function openFromHash() {
+        const projectId = decodeURIComponent(window.location.hash.slice(1));
+
+        if (document.getElementById("project-" + projectId)) {
+            showProject(projectId);
+        }
+    }
+
+    openFromHash();
+
+    window.addEventListener("hashchange", openFromHash);
+
+});
+</script>
+
+
+</body>
 </html>

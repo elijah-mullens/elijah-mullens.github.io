@@ -3841,3 +3841,11 @@ input, select, textarea {
         width: 100%;
     }
 }
+
+/* Extra spacing below research tiles on mobile */
+
+@media screen and (max-width: 736px) {
+    .homepage #two .research-grid {
+        padding-bottom: 30px;
+    }
+}
